@@ -1,0 +1,197 @@
+#row1{
+    color: rgb(0, 0, 0);
+  font-size: 20px;
+  background-color: beige;
+  padding-left: 10px;
+  padding-right: 50px;
+}
+#main{
+    font-size: 27px;
+}
+#hd{
+    font-size: 30px;
+    text-align: center;
+    color: rgb(97, 13, 97);
+}
+#gh{
+    font-size: larger;
+
+}
+#ghm{
+    font-size: 23px;
+    color: rgb(0,0,255);
+
+}
+#gr{
+    width: 1500px;
+    border-width: 20px;
+    margin-left: 20px;
+ border-style: solid;
+ border-color: aqua;
+}
+#H1{
+    text-align: center;
+}
+#first{
+    display: inline;
+}
+#sec{
+    height: 200px;
+    width: 300px;
+    margin-left: 325px;
+}
+#td{
+    height: 200px;
+    width: 300px;
+    margin-left: 325px;
+}
+#h2{
+    text-align: center;
+    color: rgb(97,13,97);
+    display: inline;
+}
+#com{
+    color: rgb(0, 0, 0);
+  background-color: beige;
+  padding-left: 10px;
+  padding-right: 50px;
+  padding-bottom: 50px;
+  font-size: 23px;
+}
+#five{
+    font-size: 30px;
+    text-align: center;
+    color: rgb(0,0,255);
+}
+#dec{
+    text-align: center;
+    color: rgb(97,13,97);
+    display: inline;
+}
+#bec{
+    color: blue;
+    display: inline;
+}
+#cp{
+    color: rgb(0, 0, 0);
+  background-color: beige;
+  padding-left: 10px;
+  padding-right: 50px;
+  padding-bottom: 50px;
+  font-size: 23px;
+}
+#to{
+    font-size: 30px;
+    text-align: center;
+    color: rgb(0,0,255); 
+}
+#gt{
+    width: 1000px;
+    height: 1200px;
+    border-width: 20px;
+    margin-left: 20px;
+ border-style: solid;
+ border-color: aqua;
+ display: inline;
+}
+#pop{
+    text-align: center;
+    color: rgb(97,13,97);
+    display: block;
+    margin-top: 50px;
+}
+#r{
+    color: green;
+    display: inline;
+    background-color: rgb(218, 149, 149);
+}
+#u{
+    color: green;
+    display: inline;
+    background-color: rgb(218, 149, 149);
+    margin-left: 525px;
+}
+#tr{
+    color: green;
+    display: inline;
+    background-color: rgb(218, 149, 149);
+    margin-left: 525px;
+}
+#ind{
+    font-size: 30PX;
+    color: black;
+    margin-top: 200px;
+    display: inline;
+    padding-top: 200px;
+}
+#ei{
+    font-size: 30PX;
+    color: black;
+    margin-top: 200px;
+    display: inline;
+    padding-top: 200px;
+    margin-left: 600px;
+}
+#inc{
+    font-size: 30PX;
+    color: black;
+    margin-top: 200px;
+    display: inline;
+    padding-top: 200px;
+    margin-left: 600px;
+}
+#afr{
+    font-size: 34PX;
+    color: black;
+    margin-top: 200px;
+    display: inline;
+    padding-top: 200px;
+    font-style: bold;
+}
+#afp{
+    font-size: 34PX;
+    color: black;
+    margin-top: 200px;
+    display: inline;
+    padding-top: 200px;
+    font-style: bold;
+    margin-left: 550px;
+
+}
+#ing{
+ display: inline;
+ padding-left: 500px;
+}
+#conc{
+    color: rgb(250, 0, 0);
+    display: inline;
+    margin-top: 50px;
+    font-size: 150px;
+}
+#end{
+    color: rgb(0, 0, 0);
+  font-size: 30px;
+  display: inline;
+}
+#key{
+    color: blue;
+    font-size: 37px;
+}
+#ry{
+    text-align: center;
+    font-size: 30px;
+    font-style: italic;
+    color: brown;
+}
+#bgg{
+    margin-left: 750px;
+   
+    color: brown;
+}
+#but{
+    color: aqua;
+    height: 50px;
+    width: 120px;
+    background-color: black;
+
+}
